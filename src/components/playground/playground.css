@@ -1,0 +1,97 @@
+.playground {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin: 18px 0;
+  background: var(--bg-inset);
+  overflow: hidden;
+}
+
+.playground__toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 10px;
+  background: var(--bg-raised);
+  border-bottom: 1px solid var(--border);
+}
+
+.playground__lang {
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.08em;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.playground__badge {
+  font-weight: 400;
+  color: var(--yellow);
+  border: 1px solid var(--yellow);
+  border-radius: 999px;
+  padding: 0 8px;
+  font-size: 10px;
+  opacity: 0.85;
+}
+
+.playground__actions {
+  display: flex;
+  gap: 6px;
+}
+
+.playground__sandbox-host {
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.static-code {
+  margin: 0;
+  padding: 12px 16px;
+  font-size: 14px;
+  line-height: 21px;
+  overflow-x: auto;
+  background: var(--bg-inset);
+}
+
+/* Standalone static blocks inside markdown */
+.markdown .static-code {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin: 14px 0;
+}
+
+.console-panel {
+  border-top: 1px solid var(--border);
+  background: #0e0f12;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.console-panel__logs {
+  padding: 8px 12px;
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.console-panel__empty {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.console-line {
+  white-space: pre-wrap;
+  word-break: break-word;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+  padding: 1px 0;
+}
+
+.console-line--log { color: var(--text); }
+.console-line--info { color: var(--accent); }
+.console-line--warn { color: var(--yellow); }
+.console-line--error { color: var(--red); }
+.console-line--debug { color: var(--purple); }
+.console-line--system { color: var(--muted); font-style: italic; }

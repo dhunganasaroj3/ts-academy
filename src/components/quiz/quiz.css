@@ -1,0 +1,314 @@
+/* Quiz engine styles */
+
+.quiz {
+  margin-top: 28px;
+}
+
+/* ── Progress header ── */
+.quiz__progress {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.quiz__progress-label {
+  font-size: 13px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.quiz__dots {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.quiz__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--border-strong);
+  transition: background 0.15s;
+}
+
+.quiz__dot--current {
+  background: var(--accent);
+}
+
+.quiz__dot--correct {
+  background: var(--green);
+}
+
+.quiz__dot--wrong {
+  background: var(--red);
+}
+
+/* ── Question card ── */
+.question-card {
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+}
+
+.question-card__prompt {
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0 0 16px;
+  white-space: pre-wrap;
+}
+
+.question-card__code {
+  margin-bottom: 16px;
+}
+
+.question-card__choices {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 0;
+}
+
+/* ── Choice buttons ── */
+.quiz-choice {
+  width: 100%;
+  text-align: left;
+  background: var(--bg-inset);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  padding: 10px 14px;
+  font-size: 14px;
+  font-family: var(--sans);
+  cursor: pointer;
+  transition: border-color 0.12s, background 0.12s;
+  line-height: 1.4;
+}
+
+.quiz-choice:hover:not(:disabled) {
+  border-color: var(--accent);
+  background: var(--accent-dim);
+}
+
+.quiz-choice:disabled {
+  cursor: default;
+}
+
+.quiz-choice--correct {
+  border-color: var(--green) !important;
+  background: var(--green-dim) !important;
+  color: var(--green);
+}
+
+.quiz-choice--wrong {
+  border-color: var(--red) !important;
+  background: var(--red-dim) !important;
+  color: var(--red);
+}
+
+/* ── Feedback block ── */
+.quiz-feedback {
+  margin-top: 14px;
+  padding: 12px 14px;
+  background: var(--bg-inset);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-dim);
+}
+
+.quiz-feedback__verdict {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.quiz-feedback__verdict--correct {
+  color: var(--green);
+}
+
+.quiz-feedback__verdict--wrong {
+  color: var(--red);
+}
+
+/* ── Next button row ── */
+.quiz__nav {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 14px;
+}
+
+/* ── Summary ── */
+.quiz-summary {
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+}
+
+.quiz-summary__heading {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 4px;
+}
+
+.quiz-summary__score {
+  font-size: 15px;
+  color: var(--text-dim);
+  margin: 0 0 18px;
+}
+
+.quiz-summary__score strong {
+  color: var(--text);
+}
+
+.quiz-summary__list {
+  list-style: none;
+  margin: 0 0 20px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.quiz-summary__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.quiz-summary__icon {
+  flex-shrink: 0;
+  font-style: normal;
+  margin-top: 1px;
+}
+
+.quiz-summary__actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* ── Exam page ── */
+.exam-page {
+  padding: 36px 48px 80px;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.exam-page__header {
+  margin-bottom: 28px;
+}
+
+.exam-page__header h1 {
+  font-size: 28px;
+  margin: 0 0 6px;
+}
+
+.exam-page__meta {
+  color: var(--text-dim);
+  font-size: 14px;
+  margin: 0 0 20px;
+}
+
+.exam-start-card {
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.exam-start-card__row {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.exam-start-card__stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.exam-start-card__stat-label {
+  font-size: 12px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.exam-start-card__stat-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.exam-best {
+  margin-bottom: 16px;
+  font-size: 14px;
+  color: var(--text-dim);
+}
+
+.exam-best strong {
+  color: var(--text);
+}
+
+.exam-best--passed strong {
+  color: var(--green);
+}
+
+.exam-result {
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  text-align: center;
+}
+
+.exam-result__badge {
+  font-size: 48px;
+  margin-bottom: 8px;
+}
+
+.exam-result__title {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.exam-result__title--pass {
+  color: var(--green);
+}
+
+.exam-result__title--fail {
+  color: var(--red);
+}
+
+.exam-result__score {
+  font-size: 15px;
+  color: var(--text-dim);
+  margin: 0 0 20px;
+}
+
+.exam-result__actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.exam-not-ready {
+  padding: 48px;
+  text-align: center;
+  color: var(--text-dim);
+}
+
+.exam-not-ready p {
+  margin: 8px 0 0;
+  font-size: 15px;
+}

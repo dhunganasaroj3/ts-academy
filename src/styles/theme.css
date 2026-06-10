@@ -1,0 +1,116 @@
+:root {
+  color-scheme: dark;
+
+  --bg: #16181d;
+  --bg-raised: #1d2026;
+  --bg-inset: #121317;
+  --border: #2c3038;
+  --border-strong: #3a3f4a;
+  --text: #d7dae0;
+  --text-dim: #9aa0ab;
+  --muted: #6b7280;
+  --accent: #3794ff;
+  --accent-hover: #5da9ff;
+  --accent-dim: rgba(55, 148, 255, 0.14);
+  --green: #4ec06b;
+  --green-dim: rgba(78, 192, 107, 0.14);
+  --red: #f25555;
+  --red-dim: rgba(242, 85, 85, 0.12);
+  --yellow: #e5c07b;
+  --purple: #b988f3;
+
+  --mono: 'JetBrains Mono', 'Fira Code', ui-monospace, 'Cascadia Code', Menlo, monospace;
+  --sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --radius: 8px;
+  --radius-sm: 5px;
+
+  --tier0: #8a93a3;
+  --tier1: #4ec06b;
+  --tier2: #3794ff;
+  --tier3: #b988f3;
+  --tier4: #e5916b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--accent-hover);
+}
+
+button {
+  font-family: var(--sans);
+  cursor: pointer;
+}
+
+code,
+pre {
+  font-family: var(--mono);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.btn {
+  background: var(--bg-raised);
+  border: 1px solid var(--border-strong);
+  color: var(--text);
+  border-radius: var(--radius-sm);
+  padding: 5px 14px;
+  font-size: 13px;
+  transition: background 0.12s, border-color 0.12s;
+}
+.btn:hover {
+  background: var(--border);
+}
+.btn--primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.btn--primary:hover {
+  background: var(--accent-hover);
+}
+.btn--ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--text-dim);
+}
+.btn--ghost:hover {
+  color: var(--text);
+  background: var(--bg-raised);
+}
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

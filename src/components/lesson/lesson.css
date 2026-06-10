@@ -1,0 +1,61 @@
+.lesson-page {
+  padding: 28px 40px 80px;
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.lesson-page__head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.tier-chip {
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 2px 12px;
+  border: 1px solid var(--border-strong);
+  color: var(--text-dim);
+}
+
+.tier-chip--tier0 { color: var(--tier0); border-color: var(--tier0); }
+.tier-chip--tier1 { color: var(--tier1); border-color: var(--tier1); }
+.tier-chip--tier2 { color: var(--tier2); border-color: var(--tier2); }
+.tier-chip--tier3 { color: var(--tier3); border-color: var(--tier3); }
+.tier-chip--tier4 { color: var(--tier4); border-color: var(--tier4); }
+
+.lesson-page__minutes {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.lesson-page__section {
+  margin-top: 48px;
+  border-top: 1px solid var(--border);
+  padding-top: 8px;
+  max-width: 860px;
+}
+
+.lesson-page__footer {
+  margin-top: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+  max-width: 860px;
+}
+
+.lesson-page__nav {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.lesson-page__pending {
+  color: var(--muted);
+}
